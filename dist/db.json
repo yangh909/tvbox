@@ -13,10 +13,6 @@
       "url": "http://肥猫.net"
     },
     {
-      "name": "摸鱼儿",
-      "url": "https://6800.kstore.vip/fish.json"
-    },
-    {
       "name": "菜妮丝",
       "url": "https://0.wudaozhe.net/tvbox/菜妮丝.json"
     },
@@ -69,10 +65,6 @@
       "url": "http://home.jundie.top:81/top98.json"
     },
     {
-      "name": "机缘巧盒凯弟",
-      "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json"
-    },
-    {
       "name": "宝盒",
       "url": "https://3043.kstore.space/bhvip/bh/bh2.json"
     },
@@ -123,6 +115,10 @@
     {
       "name": "哈吉米",
       "url": "https://17264.kstore.space/哈基米.png"
+    },
+    {
+      "name": "分享者",
+      "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json"
     },
     {
       "name": "时光",
